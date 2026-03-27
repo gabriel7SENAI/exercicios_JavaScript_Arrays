@@ -60,3 +60,9 @@ console.clear();
 //   }
 // }
 // console.log(maior);
+
+
+
+let num = Math.random() * 6;
+
+console.log(num.toFixed(0))
